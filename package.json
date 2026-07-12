@@ -1,0 +1,17 @@
+{
+  "name": "discord-vc-247-bot",
+  "version": "1.0.0",
+  "description": "Discord Voice Channel 24/7 Bot — Anti-Mental Edition",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=16.11.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "@discordjs/voice": "^0.18.0",
+    "express": "^4.21.0"
+  }
+}
